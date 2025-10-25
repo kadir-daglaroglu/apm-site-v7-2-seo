@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://apm-site-v7-2-seo.vercel.app/sitemap.xml
